@@ -2,6 +2,15 @@
 
 A local-first mobile repair and electronics storefront for the Indian market. The current repair prices and 30 catalogue items are demonstration data. Product illustrations depict generic concept hardware.
 
+[Live demo](https://vishalsinghbhadoriya.github.io/reboot/)
+
+## Engineering highlights
+
+- **Repair estimator:** Model-specific repair pricing and part-grade selection, with quote requests for unsupported repairs.
+- **State management:** Zustand persistence for cart, wishlist, comparisons and repair selections, with stale-data validation.
+- **Interactive UI:** GSAP, Motion and separately loaded Three.js with a WebGL fallback.
+- **Quality:** TypeScript, lazy routes, reduced-motion support and Vitest coverage of business logic.
+
 ## Run locally
 
 Use Node.js 22.12+ and npm.
