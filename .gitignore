@@ -3,3 +3,18 @@ dist/
 .env.local
 *.log
 .qa/
+
+# Local credentials, deployment and test artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.vercel/
+coverage/
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db
